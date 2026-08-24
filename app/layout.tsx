@@ -1,0 +1,3 @@
+import './globals.css'; import Link from 'next/link';
+export const metadata={title:'Novus Store Service',description:'La solution à vos besoins.'};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="fr"><body><header><Link className="brand" href="/">NOVUS <span>STORE SERVICE</span></Link><nav><Link href="/local">Produits locaux</Link><Link href="/importer">Importer</Link><Link href="/track">Suivre une commande</Link><Link className="admin" href="/admin">Administration</Link></nav></header><main>{children}</main><footer>© 2026 NOVUS STORE SERVICE · La solution à vos besoins.</footer></body></html>}

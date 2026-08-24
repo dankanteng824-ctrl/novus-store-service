@@ -1,0 +1,1 @@
+import {db} from '@/lib/db';import{NextResponse}from'next/server';export async function GET(_:Request,{params}:{params:Promise<{number:string}>}){const {number}=await params;const o=await db.order.findUnique({where:{number}});return o?NextResponse.json(o):NextResponse.json({error:'Not found'},{status:404})}
